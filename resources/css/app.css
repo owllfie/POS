@@ -1,0 +1,45 @@
+@import 'tailwindcss';
+
+@source '../../vendor/laravel/framework/src/Illuminate/Pagination/resources/views/*.blade.php';
+@source '../../storage/framework/views/*.php';
+@source '../**/*.blade.php';
+@source '../**/*.js';
+
+@theme {
+    --font-sans: 'Instrument Sans', ui-sans-serif, system-ui, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji',
+        'Segoe UI Symbol', 'Noto Color Emoji';
+    
+    --color-brand-50: #fdfbf7;
+    --color-brand-100: #f6efe2;
+    --color-brand-200: #eadcca;
+    --color-brand-300: #dac4aa;
+    --color-brand-400: #c2a384;
+    --color-brand-500: #a7805e;
+    --color-brand-600: #8c6239;
+    --color-brand-700: #6d4b2b;
+    --color-brand-800: #4e351f;
+    --color-brand-900: #2c221e;
+    
+    --color-mix-50: #f4f7f5;
+    --color-mix-100: #e5ebe7;
+    --color-mix-200: #ccd8cf;
+    --color-mix-300: #a7bcad;
+    --color-mix-400: #7d9b86;
+    --color-mix-500: #5f7d65;
+    --color-mix-600: #49634e;
+    --color-mix-700: #3b503f;
+    --color-mix-800: #304134;
+    --color-mix-900: #27352b;
+
+    --color-accent-50: #fcf6f4;
+    --color-accent-100: #f9ece7;
+    --color-accent-200: #f2d5cb;
+    --color-accent-300: #e5b5a3;
+    --color-accent-400: #d38c73;
+    --color-accent-500: #c06c54;
+    --color-accent-600: #a8523a;
+    --color-accent-700: #8b402b;
+    --color-accent-800: #6e3020;
+    --color-accent-900: #4d1f13;
+}
+
